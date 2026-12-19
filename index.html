@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Centre - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+    <header id="site-header"></header>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>How can we help?</h1>
+                <p>Wellcome to our Help Centre. Here you will find quick, clear answers to the modt common questions about our services, so you can get what you need without waiting.</p>
+                <form class="search-form" action="faq.html" method="get" role="search">
+                    <input type="search" name="q" placeholder="Search for a question, eg-renew" arial-label="Search Question">
+                    <button class="btn" type="submit">Search</button>
+                </form>
+            </div>
+        </section>
+        <div class="container">
+            <h2>Search by browser</h2>
+            <div class="card-grid four" id="category-cards"></div>
+
+            <div class="two-col">
+                <section>
+                    <h2>Recently updated answers.</h2>
+                    <div class="panel"><ul class="recent-list" id="recent-list"></ul> </div>
+                </section>
+                <section>
+                    <h2>Can't find answers?</h2>
+                    <div class="panel">
+                        <p>Our team is happy to help. Visit the<a href="contact.html">Contact &amp; Ask</a>to reach us or submit a new question.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer id="site-footer"></footer>
+    <section src="data.js"></section>
+    <script src="main.js"></script>
+    
+</body>
+</html>
